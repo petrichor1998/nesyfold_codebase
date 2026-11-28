@@ -81,4 +81,4 @@ python exp2.py --dataset_name PLACES3 --model_check_path "model_checkpoints/mode
 **exp2.py** : This file contains the code for implementing the pipeline for semantic labelling the predicates used in the rule set.
 
 
-For questions or queries email: parth.padalkar@utdallas.edu
+For questions or queries email: padalkar@txstate.edu
